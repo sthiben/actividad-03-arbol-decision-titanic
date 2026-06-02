@@ -1,8 +1,8 @@
-\# Actividad 03: Método Supervisado con Árbol de Decisión
+# Actividad 03: Método Supervisado con Árbol de Decisión
 
 
 
-\## Descripción
+## Descripción
 
 
 
@@ -14,7 +14,7 @@ El objetivo es construir un modelo capaz de predecir si un pasajero del Titanic 
 
 
 
-\## Dataset
+## Dataset
 
 
 
@@ -22,45 +22,45 @@ Se utilizó el dataset Titanic, cargado desde el archivo `titanic\_train.csv`.
 
 
 
-\## Técnicas utilizadas
+## Técnicas utilizadas
 
 
 
-\- Aprendizaje supervisado
+- Aprendizaje supervisado
 
-\- Árbol de Decisión
+- Árbol de Decisión
 
-\- Limpieza de datos
+- Limpieza de datos
 
-\- Conversión de variables categóricas
+- Conversión de variables categóricas
 
-\- División de datos en entrenamiento y prueba
+- División de datos en entrenamiento y prueba
 
-\- Evaluación con exactitud
+- Evaluación con exactitud
 
-\- Matriz de confusión
+- Matriz de confusión
 
-\- Visualización del árbol
+- Visualización del árbol
 
-\- Reglas de decisión
-
-
-
-\## Librerías utilizadas
+- Reglas de decisión
 
 
 
-\- pandas
-
-\- numpy
-
-\- matplotlib
-
-\- scikit-learn
+## Librerías utilizadas
 
 
 
-\## Resultado principal
+- pandas
+
+- numpy
+
+- matplotlib
+
+- scikit-learn
+
+
+
+## Resultado principal
 
 
 
@@ -68,7 +68,7 @@ El modelo obtuvo una exactitud aproximada de 85.88%, mostrando un desempeño ade
 
 
 
-\## Autor
+## Autor
 
 
 
